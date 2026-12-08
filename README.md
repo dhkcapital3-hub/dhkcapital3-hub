@@ -1,6 +1,6 @@
 # Diana Kwon
 
-I build practical, auditable finance tools that help founders and finance teams make clearer decisions.
+I build practical, auditable finance tools that help leaders and finance teams make clearer decisions.
 
 ## Start here
 
@@ -8,7 +8,7 @@ I build practical, auditable finance tools that help founders and finance teams 
 |---|---|
 | [AI CFO Toolkit](https://github.com/dhkcapital3-hub/ai-cfo-toolkit) | FP&A helpers for variance analysis, forecasting, runway, and a monthly CFO pack |
 | [13-Week Cash Flow Forecaster](https://github.com/dhkcapital3-hub/cash-flow-forecaster) | Weekly receipts, payments, rolling cash, and cash-crunch flags |
-| [Monte Carlo Simulator](https://github.com/dhkcapital3-hub/monte-carlo-simulator) | Startup portfolio outcomes and cash runway, expressed as percentiles and probabilities |
+| [Monte Carlo Simulator](https://github.com/dhkcapital3-hub/monte-carlo-simulator) | portfolio outcomes and cash runway, expressed as percentiles and probabilities |
 
 ## Explore the toolkit
 
@@ -25,4 +25,4 @@ I build practical, auditable finance tools that help founders and finance teams 
 
 Most projects are written in Python. Visit each repository for its documentation and implementation details.
 
-I’m happy to collaborate on practical finance and data projects. [Browse my portfolio](https://github.com/dhkcapital3-hub/diana-kwon-portfolio) or explore the repositories above.
+I’m happy to collaborate on practical finance and data projects.
