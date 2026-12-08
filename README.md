@@ -2,7 +2,6 @@
 
 I build practical, auditable tools for business finance and decision-making.
 
-[Portfolio & project demos](https://github.com/dhkcapital3-hub/diana-kwon-portfolio)
 
 ## What I'm building
 
