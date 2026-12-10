@@ -14,8 +14,6 @@ Tools that help founders and finance teams make clearer decisions:
 
 ## Interactive portfolio demos
 
-Explore a few hands-on FP&A models from my [finance dashboard portfolio](https://dhkcapital3-hub.github.io/saas-dashboard-portfolio/):
-
 - [P&L and Unit Economics](https://dhkcapital3-hub.github.io/saas-dashboard-portfolio/#p1)
 - [Budget Variance](https://dhkcapital3-hub.github.io/saas-dashboard-portfolio/#p2)
 - [ARR Bridge](https://dhkcapital3-hub.github.io/saas-dashboard-portfolio/#p3)
