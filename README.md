@@ -1,6 +1,6 @@
 # Hi, I'm Diana Kwon
 
-I’m a strategic finance professional building practical, AI-powered tools that bring financial analysis, planning, and business decision-making to life.
+I’m building practical, AI-powered tools that bring financial analysis, planning, and business decision-making to life.
 
 My work combines financial expertise with hands-on experimentation in AI, automation, analytics, and interactive applications—with an emphasis on practical utility, transparency, and auditability.
 
