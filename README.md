@@ -1,11 +1,11 @@
 # Hi, I'm Diana Kwon
 
-I build practical, auditable tools for business finance and decision-making.
+I build practical, auditable tools with AI for business finance and decision-making.
 
 
 ## What I'm building
 
-Tools that help founders and finance teams make clearer decisions:
+Tools that help business and finance teams make clearer decisions:
 
 - **FP&A and planning:** [AI CFO Toolkit](https://github.com/dhkcapital3-hub/ai-cfo-toolkit) · [Annual Budget Builder](https://github.com/dhkcapital3-hub/annual-budget-builder)
 - **Cash and working capital:** [13-Week Cash Flow Forecaster](https://github.com/dhkcapital3-hub/cash-flow-forecaster) · [Accounts Receivable Tracker](https://github.com/dhkcapital3-hub/accounts-receivable-tracker) · [Mini Treasurer](https://github.com/dhkcapital3-hub/mini-treasurer)
