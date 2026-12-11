@@ -21,7 +21,7 @@ I focus on translating real-world finance challenges into practical technology s
 - Prefer small, focused tools over black boxes.
 - Make draft commentary reviewable by a person before it is shared or acted on.
 
-Projects are independent demonstrations and use illustrative data unless otherwise 
+Projects are independent demonstrations and use illustrative data 
 
 - **FP&A and planning:** [AI CFO Toolkit](https://github.com/dhkcapital3-hub/ai-cfo-toolkit) · [Annual Budget Builder](https://github.com/dhkcapital3-hub/annual-budget-builder)
 - **Cash and working capital:** [13-Week Cash Flow Forecaster](https://github.com/dhkcapital3-hub/cash-flow-forecaster) · [Accounts Receivable Tracker](https://github.com/dhkcapital3-hub/accounts-receivable-tracker) · [Mini Treasurer](https://github.com/dhkcapital3-hub/mini-treasurer)
