@@ -1,6 +1,6 @@
 # Hi, I'm Diana Kwon
 
-I build practical finance tools for founders and finance teams—from planning and cash management to decision support. My focus is making useful AI-enabled tools with transparent calculations and reviewable outputs.
+I build practical, AI-powered finance tools that bring financial analysis, planning, and business decision-making to life. I combine financial expertise with hands-on experimentation in AI, automation, analytics, and interactive applications—with an emphasis on practical utility, transparency, and auditability.
 
 ## What I'm building
 
