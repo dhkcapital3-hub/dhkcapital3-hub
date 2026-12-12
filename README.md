@@ -9,9 +9,6 @@ I build practical, AI-powered finance tools that bring financial analysis, plann
 - **Pricing and scenarios:** [Pricing & Break-Even Calculator](https://github.com/dhkcapital3-hub/pricing-and-break-even-calculator) · [Monte Carlo Simulator](https://github.com/dhkcapital3-hub/monte-carlo-simulator) — test margins, assumptions, and possible outcomes.
 - **Trading analytics:** [Trade Journal](https://github.com/dhkcapital3-hub/trade-journal) — review performance, drawdowns, and risk.
 
-## Interactive portfolio
-
-Try the [SaaS finance dashboard demos](https://dhkcapital3-hub.github.io/saas-dashboard-portfolio/) or browse the [source repository](https://github.com/dhkcapital3-hub/saas-dashboard-portfolio).
 
 ## How I approach the work
 
